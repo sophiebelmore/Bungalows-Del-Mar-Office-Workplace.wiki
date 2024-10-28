@@ -2,8 +2,6 @@ Selecting the right rental space in Del Mar is one of the most important busines
 
 Your first question should be whether the office is easily accessible to your employees and customers. If you select your office space in a remote location then you will have a series of issues. A number of factors are linked to the office location. If the office has easy accessibility, you will be able to attract more customers.
 
-[thebungalowsdelmar](https://www.thebungalowsdelmar.com/uploads/1/3/0/0/130016290/the-bungalows-ollie-paterson-med-res-1004_orig.jpg)
-
 Does the size of the office meet your current and future needs? The office layout should be highly functional. A well-designed space can enhance productivity, collaboration, and employee morale. Along with it, the office should also have all the latest amenities so that you have the modern look and feel. The overall experience of the office is determined by the amenities offered by the property.
 
 Carefully review the lease agreement and understand all the terms and conditions. Who is responsible for the maintenance of the property? If the tenant has to take care of the maintenance, then what is the scope of the maintenance and what aspects of maintenance are covered? You must not leave these questions unanswered.
